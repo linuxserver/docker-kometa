@@ -40,6 +40,7 @@ curl-cffi                  0.17.0            python
 docopt                     0.6.2             python                   
 fastfingertips             0.1.4             python                   
 findutils                  4.10.0-r1         apk                      
+fonttools                  4.69.1            python                   
 gdbm                       1.26-r0           apk                      
 gitdb                      4.0.12            python                   
 gitpython                  3.2.1             python                   
@@ -148,6 +149,7 @@ typing-extensions          4.16.0            python
 typing-inspection          0.4.5             python                   
 tzdata                     2026.6            python                   
 tzdata                     2026f-r0          apk                      
+uharfbuzz                  0.57.0            python                   
 urllib3                    2.8.0             python                   
 utmps-libs                 0.1.3.3-r0        apk                      
 wheel                      0.46.3            python                   
