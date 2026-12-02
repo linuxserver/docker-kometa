@@ -111,9 +111,9 @@ procps-ng                  4.0.6-r0          apk
 psutil                     7.2.2             python                   
 pyc                        3.14.10-r2        apk                      
 pycparser                  3.12              python                   
-pydantic                   2.14.3            python                   
-pydantic-core              2.50.4            python                   
-pyinstrument               5.1.3             python                   
+pydantic                   2.14.4            python                   
+pydantic-core              2.50.5            python                   
+pyinstrument               5.1.4             python                   
 pylast                     7.3.0             python                   
 pyparsing                  3.3.3             python                   
 python-dateutil            4.0.0             python                   
