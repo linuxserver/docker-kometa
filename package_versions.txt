@@ -51,9 +51,9 @@ gui-64                     UNKNOWN           binary
 gui-arm64                  UNKNOWN           binary                   
 h11                        0.16.0            python                   
 httpcore                   1.0.9             python                   
-httpcore2                  2.16.2            python                   
-httpx                      0.28.1            python                   
-httpx2                     2.16.2            python                   
+httpcore2                  2.18.1            python                   
+httpx                      0.29.0            python                   
+httpx2                     2.18.1            python                   
 idna                       3.20              python                   
 importlib-metadata         8.7.1             python                   
 jaraco-context             6.1.0             python                   
@@ -100,7 +100,8 @@ nghttp2-libs               1.70.0-r0         apk
 num2words                  0.5.14            python                   
 oauthlib                   4.0.1             python                   
 oniguruma                  6.9.10-r0         apk                      
-packaging                  26.3              python  (+1 duplicate)   
+packaging                  26.3              python                   
+packaging                  26.4              python                   
 pathvalidate               3.3.1             python                   
 pcre2                      10.49-r0          apk                      
 pillow                     13.0.0            python                   
