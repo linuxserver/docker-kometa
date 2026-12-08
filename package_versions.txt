@@ -88,7 +88,7 @@ libunistring               1.4.2-r0          apk
 libxml2                    2.13.9-r5         apk                      
 libxslt                    1.1.43-r4         apk                      
 linux-pam                  1.7.1-r2          apk                      
-lxml                       6.2.0             python                   
+lxml                       6.2.1             python                   
 markdown                   3.11.4            python                   
 more-itertools             10.8.0            python                   
 mpdecimal                  4.0.1-r0          apk                      
@@ -139,7 +139,7 @@ shadow                     4.20.4-r0         apk
 skalibs-libs               2.15.0.0-r0       apk                      
 smmap                      5.0.3             python                   
 soupsieve                  4.1.4             python                   
-sqlite-libs                3.53.4-r0         apk                      
+sqlite-libs                3.54.1-r0         apk                      
 ssl_client                 1.37.0-r32        apk                      
 tenacity                   9.2.1             python                   
 termcolor                  3.3.0             python                   
