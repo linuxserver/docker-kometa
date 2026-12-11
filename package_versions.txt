@@ -54,7 +54,7 @@ httpcore                   1.0.9             python
 httpcore2                  2.18.1            python                   
 httpx                      0.29.0            python                   
 httpx2                     2.18.1            python                   
-idna                       3.20              python                   
+idna                       3.21              python                   
 importlib-metadata         8.7.1             python                   
 jaraco-context             6.1.0             python                   
 jaraco-functools           4.4.0             python                   
