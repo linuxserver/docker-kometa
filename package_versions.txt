@@ -54,7 +54,7 @@ httpcore                   1.0.9             python
 httpcore2                  2.18.1            python                   
 httpx                      0.29.0            python                   
 httpx2                     2.18.1            python                   
-idna                       3.20              python                   
+idna                       3.21              python                   
 importlib-metadata         8.7.1             python                   
 jaraco-context             6.1.0             python                   
 jaraco-functools           4.4.0             python                   
@@ -105,7 +105,7 @@ packaging                  26.4              python
 pathvalidate               3.3.1             python                   
 pcre2                      10.49-r0          apk                      
 pillow                     13.0.0            python                   
-pip                        26.3              python                   
+pip                        26.3.1            python                   
 platformdirs               4.4.0             python                   
 plexapi                    4.18.3            python                   
 procps-ng                  4.0.6-r0          apk                      
