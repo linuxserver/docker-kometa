@@ -139,7 +139,7 @@ shadow                     4.20.4-r0         apk
 skalibs-libs               2.15.0.0-r0       apk                      
 smmap                      5.0.3             python                   
 soupsieve                  4.1.4             python                   
-sqlite-libs                3.54.1-r0         apk                      
+sqlite-libs                3.54.1-r1         apk                      
 ssl_client                 1.37.0-r32        apk                      
 tenacity                   9.2.1             python                   
 termcolor                  3.3.0             python                   
